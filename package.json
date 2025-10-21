@@ -1,0 +1,20 @@
+{
+    "name": "react-redux-app",
+    "version": "0.1.0",
+    "private": true,
+    "description": "A minimal React + Redux starter",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test --env=jsdom",
+        "eject": "react-scripts eject",
+        "lint": "eslint \"src/**/*.{js,jsx,ts,tsx}\"",
+        "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,scss,md}\""
+    },
+    "dependencies": {
+        "@reduxjs/toolkit": "^2.9.1",
+        "axios": "^1.12.2",
+        "react-redux": "^9.2.0"
+    }
+}
